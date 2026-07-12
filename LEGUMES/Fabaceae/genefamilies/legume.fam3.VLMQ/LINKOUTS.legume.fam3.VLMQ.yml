@@ -1,12 +1,9 @@
 ---
-prefix: Legume.fam3
+#NB: this should really be Legume.fam3 but currently the linkouts code expects a single (dot-separated) component prefix
+prefix: Legume
 
 gene_family_linkouts:
   -
     method: GET
     href: https://funnotate.legumeinfo.org?family={GENE_FAMILY_ID}
     text: "View tree for {GENE_FAMILY_ID}"
-      #  -
-      #method: GET
-      #href: https://mines.legumeinfo.org/legumemine/genefamily:{GENE_FAMILY_ID}
-      #text: "View report for {GENE_FAMILY_ID}"
