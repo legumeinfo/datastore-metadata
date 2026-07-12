@@ -3,9 +3,9 @@ identifier: mixed.gwas.Hu_Zhang_2014
 
 taxid: 3847
 
-scientific_name: Glycine soja
+scientific_name: Glycine max
 
-scientific_name_abbrev: glyso
+scientific_name_abbrev: glyma
 
 genotype:
   - 113 wild soybean accessions
