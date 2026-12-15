@@ -1,0 +1,14 @@
+---
+taxid: 53232
+genus: Lupinus
+species: mutabilis
+abbrev: lupmu
+commonName: tarwi
+description: "Lupinus mutabilis (tarwi or chocho) is an annual legume native to the Andean highlands of South America. Pre-Incan peoples domesticated it in northern Peru around 2,600 years ago from the wild progenitor Lupinus piurensis, selecting for non-shattering pods and larger, water-permeable seeds. Cultivated across Peru, Ecuador, and Bolivia, it serves as a high-protein food crop (requiring soaking to remove bitter alkaloids) and a nitrogen-fixing green manure for soil enrichment."
+
+strains:
+  - identifier: Inti
+    accession: Inti
+    name: Tanjil
+    origin: Chile
+    description: "the Lupinus mutabilis Inti cultivar is the first developed L. mutabilis commercial sweet variety, developed in Chile in the 1980s."

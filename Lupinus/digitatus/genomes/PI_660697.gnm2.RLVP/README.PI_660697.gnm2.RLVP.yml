@@ -18,7 +18,7 @@ genotype:
 
 supercontig_prefix: chr
 
-description: "This genome assembly was one of the genome assemblies produced by reassembling of two previously published Lupinus genomes (L.digitatus and L.digitatus)"
+description: "This genome assembly was one of the genome assemblies produced by reassembling of two previously published Lupinus genomes (L. cosentinii and L. digitatus)"
 
 dataset_doi: "10.6084/m9.figshare.32032728"
 

@@ -1,0 +1,13 @@
+---
+taxid: 53225
+genus: Lupinus
+species: digitatus
+abbrev: lupdi
+commonName: Egyptian lupin
+description: "Lupinus digitatus (Egyptian lupin) is an annual legume native to Northern Africa and Senegal. Growing 30–80 cm tall, it features silky, palmate leaves and pea-like flowers—usually bright blue, occasionally white or pale purple—arranged in whorls above the foliage. It produces short reddish pods with rough seeds and is used for livestock forage."
+strains:
+  - identifier: PI_660697
+    accession: PI_660697
+    name: PI_660697
+    origin: Spain
+    description: "This genome assembly was one of the genome assemblies produced by reassembling of two previously published Lupinus genomes (L. cosentinii and L. digitatus)"

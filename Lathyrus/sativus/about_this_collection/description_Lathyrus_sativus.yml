@@ -1,0 +1,14 @@
+---
+taxid: 3860
+genus: Lathyrus
+species: sativus
+abbrev: latsa
+commonName: grass pea, Indian pea, cicerchia, chickling vetch
+description: "Lathyrus sativus (grass pea) is a resilient annual legume cultivated for food, animal fodder, and green manure. Valued for extreme drought and flood tolerance, it thrives in poor soils where other crops fail, particularly across South Asia and East Africa. Its high-protein seeds and foliage provide crucial nutrition and nitrogen fixation. However, excessive consumption as a primary diet staple causes neurolathyrism, a paralytic disease triggered by the neurotoxin ODAP, driving breeding efforts for low-toxin varieties."
+
+strains:
+  - identifier: LS007
+    accession: LS007
+    name: grass pea
+    origin: John Innes Centre
+    description: "This genome assembly was produced by John Innes Centre. It corresponds with GenBank assembly GCA_963859935.3. The sequence was generated with PacBio, Illumina and assembled with Hifiasm, Jiucer and 3D-DNA methods"

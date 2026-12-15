@@ -1,0 +1,14 @@
+---
+taxid: 3873
+genus: Lupinus
+species: luteus
+abbrev: luplu
+commonName: yellow lupin
+description: "Yellow lupin (Lupinus luteus) is an annual legume native to the Iberian Peninsula and Mediterranean. Domesticated via low-alkaloid (sweet) varieties, it thrives in sandy, acidic soils. Cultivated in Europe and Australia, it provides high-protein livestock feed, green manure, and nitrogen fixation in sustainable crop rotations."
+
+strains:
+  - identifier: C195
+    accession: C195
+    name: AluProt-CGNA
+    origin: Chile
+    description: "Lupinus luteus cultivar AluProt-CGNA is a high-protein cultivar, developed as a crop in the La Araucanía Region, Chile. The dehulled seeds contain ~60% protein. The variety is used for animal feed (beef, chicken, fish) and for human consumption."

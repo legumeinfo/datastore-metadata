@@ -1,0 +1,14 @@
+---
+taxid: 53222
+genus: Lupinus
+species: cosentinii
+abbrev: lupco
+commonName: West Australian blue lupin
+description: "Lupinus cosentinii (West Australian blue lupin) is an upright, hairy annual legume native to the western Mediterranean and naturalized in Australia. Growing up to 1.4 meters tall, it features palmate leaves, deep nitrogen-fixing roots, and bright blue flowers. It is cultivated on sandy soils for fodder and soil improvement."
+
+strains:
+  - identifier: "98460"
+    accession: "98460"
+    name: "98460"
+    origin: Morocco
+    description: "This genome assembly was one of the genome assemblies produced by reassembling of two previously published Lupinus genomes (L.cosentinii and L.digitatus)"
