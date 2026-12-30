@@ -8,5 +8,5 @@ genomic_region_linkouts:
     text: "View {GENOMIC_REGION} in JBrowse2"
   -
     method: GET
-    href: https://peanutbase.org/tools/gcv//search?q={GENOMIC_REGION}&sources=arachis
+    href: https://gcv.legumeinfo.org/search?q={GENOMIC_REGION}&sources=arachis&sources=lis
     text: "View {GENOMIC_REGION} in arachis Genome Context Viewer"

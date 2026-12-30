@@ -8,5 +8,5 @@ genomic_region_linkouts:
     text: "View {GENOMIC_REGION} in JBrowse2"
   -
     method: GET
-    href: https://cicer.legumeinfo.org/tools/gcv//search?q={GENOMIC_REGION}&sources=cicer
+    href: https://gcv.legumeinfo.org/search?q={GENOMIC_REGION}&sources=lis&sources=cicer
     text: "View {GENOMIC_REGION} in cicer Genome Context Viewer"
