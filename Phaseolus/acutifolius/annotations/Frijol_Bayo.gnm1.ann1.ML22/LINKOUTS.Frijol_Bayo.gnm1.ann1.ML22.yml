@@ -12,9 +12,9 @@ gene_linkouts:
     text: "View Funnotate phylogram for family of {GENE_ID}"
   -
     method: GET
-    href: https://gcv.legumeinfo.org/gene;lis={GENE_ID}
+    href: https://gcv.legumeinfo.org/gene;lis={GENE_ID}?sources=lis
     text: "View {GENE_ID} in Genome Context Viewer"
   -
     method: GET
-    href: https://phaseolus.legumeinfo.org/tools/gcv//gene;phaseolus={GENE_ID}
+    href: https://gcv.legumeinfo.org/gene;phaseolus={GENE_ID}?sources=lis&sources=phaseolus
     text: "View {GENE_ID} in phaseolus Genome Context Viewer"

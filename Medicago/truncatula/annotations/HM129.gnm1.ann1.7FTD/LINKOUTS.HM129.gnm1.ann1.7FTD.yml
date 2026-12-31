@@ -12,5 +12,5 @@ gene_linkouts:
     text: "View Funnotate phylogram for family of {GENE_ID}"
   -
     method: GET
-    href: https://medicago.legumeinfo.org/tools/gcv//gene;medicago={GENE_ID}
+    href: https://gcv.legumeinfo.org/gene;medicago={GENE_ID}?sources=medicago&sources=lis
     text: "View {GENE_ID} in medicago Genome Context Viewer"

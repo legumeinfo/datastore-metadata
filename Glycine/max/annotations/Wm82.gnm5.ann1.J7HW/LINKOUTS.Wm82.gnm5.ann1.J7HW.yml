@@ -4,7 +4,7 @@ prefix: glyma.Wm82.gnm5.ann1
 gene_linkouts:
   -
     method: GET
-    href: https://glycine.legumeinfo.org/tools/gcv//gene;glycine={GENE_ID}
+    href: https://gcv.legumeinfo.org/gene;glycine={GENE_ID}?sources=glycine
     text: "View {GENE_ID} in Glycine Genome Context Viewer"
   -
     method: GET

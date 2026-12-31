@@ -4,7 +4,7 @@ prefix: medtr.HM078.gnm1.ann1
 gene_linkouts:
   -
     method: GET
-    href: https://medicago.legumeinfo.org/tools/gcv//gene;medicago={GENE_ID}
+    href: https://gcv.legumeinfo.org/gene;medicago={GENE_ID}?sources=medicago&sources=lis
     text: "View {GENE_ID} in Medicago Genome Context Viewer"
   -
     method: GET

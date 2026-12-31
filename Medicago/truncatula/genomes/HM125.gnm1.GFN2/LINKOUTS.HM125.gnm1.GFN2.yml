@@ -8,5 +8,5 @@ genomic_region_linkouts:
     text: "View {GENOMIC_REGION} in JBrowse2"
   -
     method: GET
-    href: https://medicago.legumeinfo.org/tools/gcv//search?q={GENOMIC_REGION}&sources=medicago
+    href: https://gcv.legumeinfo.org/search?q={GENOMIC_REGION}&sources=medicago&sources=lis
     text: "View {GENOMIC_REGION} in medicago Genome Context Viewer"

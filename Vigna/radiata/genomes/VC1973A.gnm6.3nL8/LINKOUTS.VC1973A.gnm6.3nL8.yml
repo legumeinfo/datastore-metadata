@@ -8,5 +8,5 @@ genomic_region_linkouts:
     text: "View {GENOMIC_REGION} in JBrowse2"
   -
     method: GET
-    href: https://vigna.legumeinfo.org/tools/gcv//search?q={GENOMIC_REGION}&sources=vigna
+    href: https://gcv.legumeinfo.org/search?q={GENOMIC_REGION}&sources=lis&sources=vigna&sources=phaseolus
     text: "View {GENOMIC_REGION} in vigna Genome Context Viewer"
